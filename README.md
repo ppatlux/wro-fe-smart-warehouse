@@ -15,15 +15,33 @@ Get the [latest release](../../releases/latest): one ZIP with all STL files and 
 
 ## What's in the set
 
-| Item | Quantity | Folder |
-| --- | --- | --- |
-| Rack | 3 | [`stl/rack`](stl/rack) |
-| Workbench | 1 | [`stl/workbench`](stl/workbench) |
-| Box | 9 | [`stl/boxes`](stl/boxes) |
-| Maintenance cone | 4 | [`stl/objects`](stl/objects) |
-| Objects | 6 | [`stl/objects`](stl/objects) |
+### Printed parts
 
-You also need wooden dowels, Ø 8 mm, in 35 mm and 50 mm lengths. We recommend buying long Ø 8 mm sticks and cutting them to length. If you decide to 3D print the dowels, models can be found in [`stl/dowels`](stl/dowels).
+| Item | Part | Quantity | Folder |
+| --- | --- | --- | --- |
+| 3 racks | Shelf | 54 | [`stl/rack`](stl/rack) |
+| | Side up | 6 | |
+| | Side down | 6 | |
+| | Mid up | 6 | |
+| | Mid down | 6 | |
+| 1 workbench | Shelf | 4 | [`stl/workbench`](stl/workbench) |
+| | Side | 2 | |
+| | Mid | 1 | |
+| 9 boxes | Box | 9 | [`stl/boxes`](stl/boxes) |
+| | Box leg | 18 | |
+| Field objects | Maintenance cone | 4 | [`stl/objects`](stl/objects) |
+| | Cylinder | 2 | |
+| | Pyramid | 2 | |
+| | Rectangular block (cube) | 2 | |
+
+### Dowels to source
+
+| Dowel | Quantity |
+| --- | --- |
+| Wooden, Ø 8 × 35 mm | 98 |
+| Wooden, Ø 8 × 50 mm | 62 |
+
+We recommend buying long Ø 8 mm sticks and cutting them to length. If you decide to 3D print the dowels, models can be found in [`stl/dowels`](stl/dowels).
 
 ## Print settings
 
